@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Iglesia Río de Dios en Gracias, Lempira, Honduras. Consulta nuestros horarios, conoce la iglesia y comparte tu petición de oración.">
+    <meta name="theme-color" content="#172F4D">
+    <title>
+      Iglesia Río de Dios | Gracias, Lempira
+    </title>
+    <link rel="icon" href="img/paloma.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer>
+    </script>
+  </head>
+  <body id="inicio">
+    <a class="saltar" href="#contenido">
+      Saltar al contenido
+    </a>
+    <!-- Iconos en un solo color; se reutilizan sin librerías externas. -->
+    <svg class="simbolos" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icono-calendario" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="2"/>
+        <path d="M7 3v5m10-5v5M3 11h18m-13 4h1m6 0h1m-8 3h1"/>
+      </symbol>
+      <symbol id="icono-ubicacion" viewBox="0 0 24 24">
+        <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+        <circle cx="12" cy="10" r="2.5"/>
+      </symbol>
+      <symbol id="icono-libro" viewBox="0 0 24 24">
+        <path d="M12 5C9 2 5 3 2 4v16c3-1 7-2 10 1 3-3 7-2 10-1V4c-3-1-7-2-10 1Zm0 0v16M5 7c2-.5 3-.5 4 0M5 10c2-.5 3-.5 4 0m6-3c1-.5 2-.5 4 0m-4 3c1-.5 2-.5 4 0"/>
+      </symbol>
+      <symbol id="icono-mision" viewBox="0 0 24 24">
+        <circle cx="11" cy="13" r="9"/>
+        <circle cx="11" cy="13" r="5"/>
+        <path d="m11 13 9-10m-1-1v4h4"/>
+      </symbol>
+      <symbol id="icono-ojo" viewBox="0 0 24 24">
+        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12Z"/>
+        <circle cx="12" cy="12" r="4"/>
+      </symbol>
+      <symbol id="icono-personas" viewBox="0 0 24 24">
+        <circle cx="12" cy="6" r="3"/>
+        <path d="M6 21v-4a6 6 0 0 1 12 0v4ZM3 9a3 3 0 1 0 0-6m18 6a3 3 0 1 1 0-6M2 21v-5a4 4 0 0 1 3-4m17 9v-5a4 4 0 0 0-3-4"/>
+      </symbol>
+      <symbol id="icono-reloj" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 6v6l4 2"/>
+      </symbol>
+      <symbol id="icono-iglesia" viewBox="0 0 24 24">
+        <path d="M12 1v6m-3-3h6M4 22V12l8-5 8 5v10ZM9 22v-6h6v6M1 22h22"/>
+      </symbol>
+      <symbol id="icono-foto" viewBox="0 0 24 24">
+        <rect x="2" y="3" width="20" height="18" rx="2"/>
+        <circle cx="8" cy="8" r="2"/>
+        <path d="m3 18 6-6 4 4 4-6 5 7"/>
+      </symbol>
+      <symbol id="icono-mensaje" viewBox="0 0 24 24">
+        <path d="M21 15a3 3 0 0 1-3 3H9l-6 4V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3Z"/>
+        <path d="M7 8h10M7 12h7"/>
+      </symbol>
+      <symbol id="icono-telefono" viewBox="0 0 24 24">
+        <path d="M5 2 2 5c0 8 9 17 17 17l3-3-5-5-3 3a17 17 0 0 1-7-7l3-3Z"/>
+      </symbol>
+    </svg>
+    <!-- Encabezado y navegación por secciones. -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="#inicio" aria-label="Iglesia Río de Dios, inicio">
+          <span class="emblema-marca">
+            <img src="img/paloma.png" alt="" width="1254" height="1254">
+          </span>
+          <span class="nombre-marca">
+            Río de Dios
+            <span>
+              Iglesia
+            </span>
+          </span>
+        </a>
+        <button class="menu-boton" type="button" aria-controls="sidebar" aria-haspopup="dialog" aria-expanded="false" hidden>
+          <span class="menu-lineas" aria-hidden="true">
+            <span>
+            </span>
+            <span>
+            </span>
+            <span>
+            </span>
+          </span>
+          <span>
+            Secciones
+          </span>
+        </button>
+        <nav id="navegacion" aria-label="Navegación principal">
+          <a href="#inicio" class="enlace-inicio">
+            Inicio
+          </a>
+          <a href="#nosotros">
+            Nosotros
+          </a>
+          <a href="#pastores">
+            Pastores
+          </a>
+          <a href="#horarios">
+            Horarios
+          </a>
+          <a href="#ministerios">
+            Ministerios
+          </a>
+          <a href="#galeria">
+            Galería
+          </a>
+          <a href="#escuela-dominical">
+            Escuela Dominical
+          </a>
+          <a href="#nuestra-fe">Conoce nuestra fe</a>
+          <a href="#testimonio">
+            Testimonio
+          </a>
+          <a href="#biblia">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-libro">
+              </use>
+            </svg>
+            Biblia
+          </a>
+          <a href="#oracion">
+            Oración
+          </a>
+          <a href="#contacto">
+            Contacto
+          </a>
+        </nav>
+      </div>
+    </header>
+    <!-- Barra lateral: se abre desde Secciones sin comprimir la página. -->
+    <dialog id="sidebar" class="sidebar" aria-labelledby="titulo-sidebar">
+      <aside class="sidebar-interior" aria-label="Barra lateral de la iglesia">
+        <div class="sidebar-cabecera">
+          <span class="emblema-marca sidebar-emblema">
+            <img src="img/paloma.png" alt="Paloma de Iglesia Río de Dios" width="1254" height="1254">
+          </span>
+          <button class="cerrar-sidebar" type="button" aria-label="Cerrar barra lateral">
+            Cerrar ×
+          </button>
+        </div>
+        <p class="sidebar-etiqueta">
+          Iglesia Río de Dios
+        </p>
+        <h2 id="titulo-sidebar">
+          Explora nuestra iglesia
+        </h2>
+        <nav class="sidebar-nav" aria-label="Secciones de la página">
+          <a href="#inicio">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-iglesia">
+              </use>
+            </svg>
+            Inicio
+          </a>
+          <a href="#nosotros">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-libro">
+              </use>
+            </svg>
+            Nosotros
+          </a>
+          <a href="#pastores">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-personas">
+              </use>
+            </svg>
+            Pastores
+          </a>
+          <a href="#horarios">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-calendario">
+              </use>
+            </svg>
+            Horarios
+          </a>
+          <a href="#ministerios">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-personas">
+              </use>
+            </svg>
+            Ministerios
+          </a>
+          <a href="#galeria">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-foto">
+              </use>
+            </svg>
+            Galería
+          </a>
+          <a href="#escuela-dominical">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-libro">
+              </use>
+            </svg>
+            Escuela Dominical
+          </a>
+          <a href="#nuestra-fe">Conoce nuestra fe</a>
+          <a href="#testimonio">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-mensaje">
+              </use>
+            </svg>
+            Testimonio
+          </a>
+          <a href="#biblia">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-libro">
+              </use>
+            </svg>
+            Biblia
+          </a>
+          <a href="#oracion">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-mensaje">
+              </use>
+            </svg>
+            Oración
+          </a>
+          <a href="#contacto">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-telefono">
+              </use>
+            </svg>
+            Contacto
+          </a>
+        </nav>
+        <div class="sidebar-contacto">
+          <p>
+            Gracias, Lempira, Honduras
+          </p>
+          <a class="boton" href="https://wa.me/50499360390" target="_blank" rel="noopener noreferrer">
+            Contactar por WhatsApp
+            <span class="solo-lector">
+              (abre otra pestaña)
+            </span>
+          </a>
+        </div>
+      </aside>
+    </dialog>
+    <main id="contenido">
+      <!-- Portada: fotografía original, sin sustituirla por la del boceto. -->
+      <section class="portada" aria-labelledby="titulo-principal">
+        <img class="foto-portada" src="img/iglesia1.jpg" alt="Vista panorámica del interior de Iglesia Río de Dios durante un servicio" fetchpriority="high" width="1280" height="960">
+        <div class="contenedor portada-interior">
+          <div class="bienvenida">
+            <h1 id="titulo-principal">
+              <span>
+                Bienvenidos a
+              </span>
+              Río de Dios
+            </h1>
+            <p class="frase">
+              Un lugar para crecer en la fe,
+              <br class="salto-escritorio">
+              servir y compartir el amor de Dios.
+            </p>
+            <blockquote class="versiculo" aria-live="polite" aria-atomic="true">
+              <p id="texto-versiculo">
+                “Después me mostró un río limpio de agua de vida, resplandeciente como cristal, que salía del trono de Dios y del Cordero”.
+              </p>
+              <cite id="referencia-versiculo">
+                Apocalipsis 22:1
+              </cite>
+            </blockquote>
+            <button class="cambiar-versiculo" id="cambiar-versiculo" type="button" hidden>
+              Leer otro versículo
+            </button>
+            <div class="acciones">
+              <a class="boton boton-claro" href="#horarios">
+                <svg class="icono" aria-hidden="true">
+                  <use href="#icono-calendario">
+                  </use>
+                </svg>
+                Ver horarios
+              </a>
+              <a class="boton boton-borde" href="https://maps.app.goo.gl/cG5mB2Zx8ZjHLzm77?g_st=iw" target="_blank" rel="noopener noreferrer">
+                <svg class="icono" aria-hidden="true">
+                  <use href="#icono-ubicacion">
+                  </use>
+                </svg>
+                Cómo llegar
+                <span class="solo-lector">
+                  (abre otra pestaña)
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="contenedor cuerpo">
+        <section class="nosotros" id="nosotros" aria-labelledby="titulo-nosotros">
+          <h2 id="titulo-nosotros" class="solo-lector">
+            Nosotros
+          </h2>
+          <article class="tarjeta-nosotros historia">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-libro">
+              </use>
+            </svg>
+            <div>
+              <h3>
+                Nuestra historia
+              </h3>
+              <p>
+                La historia de la Iglesia Río de Dios se ha construido en cada reunión, al compartir la Palabra de Dios, orar y acompañarnos unos a otros en la fe.
+              </p>
+              <p>
+                Con el tiempo, los jóvenes también encontraron un espacio propio en
+                <em>
+                  Youth Group
+                </em>
+                . Allí comparten sus experiencias, hacen preguntas y aprenden más acerca de Jesús. Para algunos, la historia con nuestra iglesia comenzó con algo tan sencillo como la invitación de un amigo a una reunión.
+              </p>
+              <p>
+                Hoy seguimos abriendo nuestras puertas a quienes desean conocer a Jesús, crecer en su fe y formar parte de nuestra comunidad.
+              </p>
+            </div>
+          </article>
+          <article class="tarjeta-nosotros">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-mision">
+              </use>
+            </svg>
+            <div>
+              <h3>
+                Nuestra misión
+              </h3>
+              <p>
+                Compartir la Palabra de Dios y acompañar a las personas a conocer a Jesús y crecer en su fe. A través de nuestros cultos y reuniones de jóvenes, ofrecemos espacios para aprender, orar y compartir en comunidad.
+              </p>
+            </div>
+          </article>
+          <article class="tarjeta-nosotros">
+            <svg class="icono" aria-hidden="true">
+              <use href="#icono-ojo">
+              </use>
+            </svg>
+            <div>
+              <h3>
+                Nuestra visión
+              </h3>
+              <p>
+                Ser una iglesia donde los jóvenes y las familias se sientan bienvenidos, fortalezcan su relación con Jesús y vivan su fe en el hogar y en la comunidad.
+              </p>
+            </div>
+          </article>
+        </section>
+        <div class="distribucion">
+          <section class="seccion pastores" id="pastores" aria-labelledby="titulo-pastores">
+            <h2 id="titulo-pastores">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-personas">
+                </use>
+              </svg>
+              Nuestros pastores
+            </h2>
+            <div class="tarjetas-pastores">
+              <article class="pastor">
+                <img class="retrato-pastor" src="img/pastor-jose-mauricio.jpg" alt="Pastor José Mauricio Vicente Romero" loading="lazy" width="1100" height="733">
+                <div>
+                  <h3>
+                    José Mauricio Vicente Romero
+                  </h3>
+                  <p class="cargo">
+                    Pastor
+                  </p>
+                </div>
+              </article>
+              <article class="pastor">
+                <img class="retrato-pastor" src="img/pastor-rigoberto.jpg" alt="Pastor Rigoberto Vásquez" loading="lazy" width="758" height="1100">
+                <div>
+                  <h3>
+                    Rigoberto Vásquez
+                  </h3>
+                  <p class="cargo">
+                    Pastor
+                  </p>
+                </div>
+              </article>
+              <article class="pastor">
+                <img class="retrato-pastor" src="img/pastor-david.jpg" alt="Pastor David Peña" loading="lazy" width="1073" height="1100">
+                <div>
+                  <h3>
+                    David Peña
+                  </h3>
+                  <p class="cargo">
+                    Pastor
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="seccion horarios" id="horarios" aria-labelledby="titulo-horarios">
+            <h2 id="titulo-horarios">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-calendario">
+                </use>
+              </svg>
+              Horarios de servicios
+            </h2>
+            <div class="tarjetas-horarios">
+              <article class="horario">
+                <h3>
+                  <svg class="icono" aria-hidden="true">
+                    <use href="#icono-calendario">
+                    </use>
+                  </svg>
+                  Martes
+                </h3>
+                <div>
+                  <p class="actividad">
+                    Culto
+                  </p>
+                  <p class="hora">
+                    <svg class="icono" aria-hidden="true">
+                      <use href="#icono-reloj">
+                      </use>
+                    </svg>
+                    <span>
+                      <time datetime="19:00">
+                        7:00 pm
+                      </time>
+                      a
+                      <time datetime="20:00">
+                        8:00 pm
+                      </time>
+                    </span>
+                  </p>
+                </div>
+              </article>
+              <article class="horario">
+                <h3>
+                  <svg class="icono" aria-hidden="true">
+                    <use href="#icono-calendario">
+                    </use>
+                  </svg>
+                  Jueves
+                </h3>
+                <div>
+                  <p class="actividad">
+                    Culto
+                  </p>
+                  <p class="hora">
+                    <svg class="icono" aria-hidden="true">
+                      <use href="#icono-reloj">
+                      </use>
+                    </svg>
+                    <span>
+                      <time datetime="19:00">
+                        7:00 pm
+                      </time>
+                      a
+                      <time datetime="20:00">
+                        8:00 pm
+                      </time>
+                    </span>
+                  </p>
+                </div>
+              </article>
+              <article class="horario">
+                <h3>
+                  <svg class="icono" aria-hidden="true">
+                    <use href="#icono-personas">
+                    </use>
+                  </svg>
+                  Viernes
+                </h3>
+                <div>
+                  <p class="actividad">
+                    Reunión de jóvenes
+                  </p>
+                  <p class="hora">
+                    <svg class="icono" aria-hidden="true">
+                      <use href="#icono-reloj">
+                      </use>
+                    </svg>
+                    <span>
+                      <time datetime="18:00">
+                        6:00 pm
+                      </time>
+                      a
+                      <time datetime="19:30">
+                        7:30 pm
+                      </time>
+                    </span>
+                  </p>
+                </div>
+              </article>
+              <article class="horario">
+                <h3>
+                  <svg class="icono" aria-hidden="true">
+                    <use href="#icono-iglesia">
+                    </use>
+                  </svg>
+                  Domingo
+                </h3>
+                <div>
+                  <p class="actividad">
+                    Culto
+                  </p>
+                  <p class="hora">
+                    <svg class="icono" aria-hidden="true">
+                      <use href="#icono-reloj">
+                      </use>
+                    </svg>
+                    <span>
+                      <time datetime="18:00">
+                        6:00 pm
+                      </time>
+                      a
+                      <time datetime="19:30">
+                        7:30 pm
+                      </time>
+                    </span>
+                  </p>
+                </div>
+              </article>
+            </div>
+            <p class="nota-horarios">
+              Hora local de Honduras.
+            </p>
+          </section>
+          <section class="seccion ministerios" id="ministerios" aria-labelledby="titulo-ministerios">
+            <h2 id="titulo-ministerios">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-personas">
+                </use>
+              </svg>
+              Ministerios
+            </h2>
+            <div class="ministerios-lista">
+              <article>
+                <h3>
+                  Youth Group
+                </h3>
+                <p>
+                  Un espacio para que los jóvenes compartan sus experiencias, hagan preguntas y aprendan más acerca de Jesús.
+                </p>
+                <a href="#horarios">
+                  Consultar reunión de jóvenes
+                </a>
+              </article>
+              <article>
+                <h3>
+                  Escuela Dominical
+                </h3>
+                <p>
+                  Un espacio de nuestra iglesia para los niños.
+                </p>
+                <a href="#escuela-dominical">
+                  Conocer Escuela Dominical
+                </a>
+              </article>
+            </div>
+          </section>
+          <section class="seccion galeria-seccion" id="galeria" aria-labelledby="titulo-galeria">
+            <h2 id="titulo-galeria">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-foto">
+                </use>
+              </svg>
+              Galería de nuestra comunidad
+            </h2>
+            <p class="ayuda-galeria" id="ayuda-galeria" hidden>
+              Selecciona una fotografía para ampliarla.
+            </p>
+            <div class="galeria" id="galeria-iglesia" data-galeria-ampliable>
+              <a class="foto" href="img/iglesia1.jpg" data-galeria aria-label="Ampliar fotografía de la iglesia">
+                <img src="img/iglesia1.jpg" alt="Vista panorámica de la congregación y el frente de la iglesia" loading="lazy" width="1280" height="960">
+                <span>
+                  Momentos en la iglesia
+                </span>
+              </a>
+              <a class="foto" href="img/iglesia2.jpg" data-galeria aria-label="Ampliar fotografía de la iglesia">
+                <img src="img/iglesia2.jpg" alt="Congregación escuchando una predicación en el interior de la iglesia" loading="lazy" width="960" height="1280">
+                <span>
+                  Momentos en la iglesia
+                </span>
+              </a>
+              <a class="foto" href="img/iglesia3.jpg" data-galeria aria-label="Ampliar fotografía de la iglesia">
+                <img src="img/iglesia3.jpg" alt="Predicación desde el púlpito con la congregación al frente" loading="lazy" width="1280" height="960">
+                <span>
+                  Momentos en la iglesia
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-01.jpg" data-galeria aria-label="Ampliar fotografía: Personas reunidas en el interior de la iglesia, con un participante de pie en el pasillo">
+                <img src="img/galeria-01-mini.jpg" alt="Personas reunidas en el interior de la iglesia, con un participante de pie en el pasillo" loading="lazy" decoding="async" width="560" height="420">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-02.jpg" data-galeria aria-label="Ampliar fotografía: Congregación de pie durante una reunión en la iglesia">
+                <img src="img/galeria-02-mini.jpg" alt="Congregación de pie durante una reunión en la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-03.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes sentados en una reunión dentro del templo">
+                <img src="img/galeria-03-mini.jpg" alt="Asistentes sentados en una reunión dentro del templo" loading="lazy" decoding="async" width="560" height="315">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-04.jpg" data-galeria aria-label="Ampliar fotografía: Vista lateral de la congregación de pie">
+                <img src="img/galeria-04-mini.jpg" alt="Vista lateral de la congregación de pie" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-05.jpg" data-galeria aria-label="Ampliar fotografía: Fotografía de grupo en el interior de la iglesia">
+                <img src="img/galeria-05-mini.jpg" alt="Fotografía de grupo en el interior de la iglesia" loading="lazy" decoding="async" width="560" height="315">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-06.jpg" data-galeria aria-label="Ampliar fotografía: Personas reunidas frente al púlpito">
+                <img src="img/galeria-06-mini.jpg" alt="Personas reunidas frente al púlpito" loading="lazy" decoding="async" width="560" height="420">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-07.jpg" data-galeria aria-label="Ampliar fotografía: Vista de la congregación desde las sillas del templo">
+                <img src="img/galeria-07-mini.jpg" alt="Vista de la congregación desde las sillas del templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-08.jpg" data-galeria aria-label="Ampliar fotografía: Personas sentadas mirando hacia el frente de la iglesia">
+                <img src="img/galeria-08-mini.jpg" alt="Personas sentadas mirando hacia el frente de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-09.jpg" data-galeria aria-label="Ampliar fotografía: Biblia abierta en primer plano durante una reunión">
+                <img src="img/galeria-09-mini.jpg" alt="Biblia abierta en primer plano durante una reunión" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-10.jpg" data-galeria aria-label="Ampliar fotografía: Congregación reunida al fondo del templo">
+                <img src="img/galeria-10-mini.jpg" alt="Congregación reunida al fondo del templo" loading="lazy" decoding="async" width="315" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-11.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes de pie en el interior de la iglesia">
+                <img src="img/galeria-11-mini.jpg" alt="Asistentes de pie en el interior de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-12.jpg" data-galeria aria-label="Ampliar fotografía: Biblia abierta con la congregación al fondo">
+                <img src="img/galeria-12-mini.jpg" alt="Biblia abierta con la congregación al fondo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-13.jpg" data-galeria aria-label="Ampliar fotografía: Un participante de pie en el pasillo del templo">
+                <img src="img/galeria-13-mini.jpg" alt="Un participante de pie en el pasillo del templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-14.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes sentados en las filas de la iglesia">
+                <img src="img/galeria-14-mini.jpg" alt="Asistentes sentados en las filas de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-15.jpg" data-galeria aria-label="Ampliar fotografía: Participantes de una reunión sentados en el templo">
+                <img src="img/galeria-15-mini.jpg" alt="Participantes de una reunión sentados en el templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-16.jpg" data-galeria aria-label="Ampliar fotografía: Dos personas de pie junto al púlpito de la iglesia">
+                <img src="img/galeria-16-mini.jpg" alt="Dos personas de pie junto al púlpito de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-17.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes sentados junto a la pared del templo">
+                <img src="img/galeria-17-mini.jpg" alt="Asistentes sentados junto a la pared del templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-18.jpg" data-galeria aria-label="Ampliar fotografía: Vista general de una reunión desde el fondo de la iglesia">
+                <img src="img/galeria-18-mini.jpg" alt="Vista general de una reunión desde el fondo de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-19.jpg" data-galeria aria-label="Ampliar fotografía: Una Biblia abierta y la congregación al fondo">
+                <img src="img/galeria-19-mini.jpg" alt="Una Biblia abierta y la congregación al fondo" loading="lazy" decoding="async" width="315" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-20.jpg" data-galeria aria-label="Ampliar fotografía: Personas reunidas en las sillas del templo">
+                <img src="img/galeria-20-mini.jpg" alt="Personas reunidas en las sillas del templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-21.jpg" data-galeria aria-label="Ampliar fotografía: Vista del interior de la iglesia con asistentes sentados">
+                <img src="img/galeria-21-mini.jpg" alt="Vista del interior de la iglesia con asistentes sentados" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-22.jpg" data-galeria aria-label="Ampliar fotografía: Un joven sostiene a un niño en el interior de la iglesia">
+                <img src="img/galeria-22-mini.jpg" alt="Un joven sostiene a un niño en el interior de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-23.jpg" data-galeria aria-label="Ampliar fotografía: Un joven sonríe mientras sostiene a un niño">
+                <img src="img/galeria-23-mini.jpg" alt="Un joven sonríe mientras sostiene a un niño" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-24.jpg" data-galeria aria-label="Ampliar fotografía: Vista general de la congregación mirando hacia el frente">
+                <img src="img/galeria-24-mini.jpg" alt="Vista general de la congregación mirando hacia el frente" loading="lazy" decoding="async" width="560" height="420">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-25.jpg" data-galeria aria-label="Ampliar fotografía: Personas de pie durante una reunión de la iglesia">
+                <img src="img/galeria-25-mini.jpg" alt="Personas de pie durante una reunión de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-26.jpg" data-galeria aria-label="Ampliar fotografía: Congregación reunida en las filas del templo">
+                <img src="img/galeria-26-mini.jpg" alt="Congregación reunida en las filas del templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-27.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes reunidos en el interior de la iglesia">
+                <img src="img/galeria-27-mini.jpg" alt="Asistentes reunidos en el interior de la iglesia" loading="lazy" decoding="async" width="315" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-28.jpg" data-galeria aria-label="Ampliar fotografía: Personas compartiendo un momento frente al púlpito">
+                <img src="img/galeria-28-mini.jpg" alt="Personas compartiendo un momento frente al púlpito" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-29.jpg" data-galeria aria-label="Ampliar fotografía: Congregación vista desde el fondo del templo">
+                <img src="img/galeria-29-mini.jpg" alt="Congregación vista desde el fondo del templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-30.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes sentados durante una reunión en el templo">
+                <img src="img/galeria-30-mini.jpg" alt="Asistentes sentados durante una reunión en el templo" loading="lazy" decoding="async" width="315" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-31.jpg" data-galeria aria-label="Ampliar fotografía: Biblia abierta frente a las filas de la congregación">
+                <img src="img/galeria-31-mini.jpg" alt="Biblia abierta frente a las filas de la congregación" loading="lazy" decoding="async" width="315" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-32.jpg" data-galeria aria-label="Ampliar fotografía: Personas sentadas junto al pasillo central">
+                <img src="img/galeria-32-mini.jpg" alt="Personas sentadas junto al pasillo central" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-33.jpg" data-galeria aria-label="Ampliar fotografía: Asistentes de pie mirando al frente del templo">
+                <img src="img/galeria-33-mini.jpg" alt="Asistentes de pie mirando al frente del templo" loading="lazy" decoding="async" width="315" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-34.jpg" data-galeria aria-label="Ampliar fotografía: Grupo de jóvenes de pie en el frente de la iglesia">
+                <img src="img/galeria-34-mini.jpg" alt="Grupo de jóvenes de pie en el frente de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-35.jpg" data-galeria aria-label="Ampliar fotografía: Reunión de la congregación en el templo">
+                <img src="img/galeria-35-mini.jpg" alt="Reunión de la congregación en el templo" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-36.jpg" data-galeria aria-label="Ampliar fotografía: Vista de las filas y el frente de la iglesia">
+                <img src="img/galeria-36-mini.jpg" alt="Vista de las filas y el frente de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-37.jpg" data-galeria aria-label="Ampliar fotografía: Panorámica del interior durante una reunión">
+                <img src="img/galeria-37-mini.jpg" alt="Panorámica del interior durante una reunión" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-38.jpg" data-galeria aria-label="Ampliar fotografía: Tres jóvenes posan juntas en el interior de la iglesia">
+                <img src="img/galeria-38-mini.jpg" alt="Tres jóvenes posan juntas en el interior de la iglesia" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+              <a class="foto" href="img/galeria-39.jpg" data-galeria aria-label="Ampliar fotografía: Vista general de una reunión desde las últimas filas">
+                <img src="img/galeria-39-mini.jpg" alt="Vista general de una reunión desde las últimas filas" loading="lazy" decoding="async" width="420" height="560">
+                <span>
+                  Nuestra comunidad
+                </span>
+              </a>
+            </div>
+            <div class="controles-galeria">
+              <p id="galeria-iglesia-estado" class="estado-galeria" role="status" aria-live="polite">
+              </p>
+              <button type="button" class="boton boton-secundario" id="mostrar-galeria-iglesia" aria-controls="galeria-iglesia" hidden>
+                Mostrar más fotografías
+              </button>
+            </div>
+          </section>
+        </div>
+        <section class="seccion escuela-dominical" id="escuela-dominical" aria-labelledby="titulo-escuela">
+          <div class="encabezado-seccion">
+            <p class="etiqueta-seccion">
+              Un espacio para los niños
+            </p>
+            <h2 id="titulo-escuela">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-libro">
+                </use>
+              </svg>
+              Escuela Dominical
+            </h2>
+            <p>
+              Conoce algunos momentos de los niños en nuestra Escuela Dominical.
+            </p>
+          </div>
+          <p class="ayuda-galeria" id="ayuda-escuela" hidden>
+            Selecciona una fotografía para ampliarla.
+          </p>
+          <div class="galeria" id="galeria-escuela" data-galeria-ampliable>
+            <a class="foto" href="img/escuela-01.jpg" data-galeria aria-label="Ampliar fotografía: Bebé con gafas de sol en una fotografía de la comunidad">
+              <img src="img/escuela-01-mini.jpg" alt="Bebé con gafas de sol en una fotografía de la comunidad" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-02.jpg" data-galeria aria-label="Ampliar fotografía: Niña jugando con una mesa de actividades">
+              <img src="img/escuela-02-mini.jpg" alt="Niña jugando con una mesa de actividades" loading="lazy" decoding="async" width="315" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-03.jpg" data-galeria aria-label="Ampliar fotografía: Niños de pie juntos en el salón de Escuela Dominical">
+              <img src="img/escuela-03-mini.jpg" alt="Niños de pie juntos en el salón de Escuela Dominical" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-04.jpg" data-galeria aria-label="Ampliar fotografía: Grupo de niños y adultos reunidos en el salón">
+              <img src="img/escuela-04-mini.jpg" alt="Grupo de niños y adultos reunidos en el salón" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-05.jpg" data-galeria aria-label="Ampliar fotografía: Niños sentados con adultos en el salón de Escuela Dominical">
+              <img src="img/escuela-05-mini.jpg" alt="Niños sentados con adultos en el salón de Escuela Dominical" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-06.jpg" data-galeria aria-label="Ampliar fotografía: Niños y adultos compartiendo el salón de Escuela Dominical">
+              <img src="img/escuela-06-mini.jpg" alt="Niños y adultos compartiendo el salón de Escuela Dominical" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-07.jpg" data-galeria aria-label="Ampliar fotografía: Niña sentada junto a una mesa infantil">
+              <img src="img/escuela-07-mini.jpg" alt="Niña sentada junto a una mesa infantil" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-08.jpg" data-galeria aria-label="Ampliar fotografía: Niña sonriendo junto a una mesa del salón">
+              <img src="img/escuela-08-mini.jpg" alt="Niña sonriendo junto a una mesa del salón" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-09.jpg" data-galeria aria-label="Ampliar fotografía: Niños realizando una actividad sobre una mesa">
+              <img src="img/escuela-09-mini.jpg" alt="Niños realizando una actividad sobre una mesa" loading="lazy" decoding="async" width="315" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-10.jpg" data-galeria aria-label="Ampliar fotografía: Grupo reunido en el salón de Escuela Dominical">
+              <img src="img/escuela-10-mini.jpg" alt="Grupo reunido en el salón de Escuela Dominical" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-11.jpg" data-galeria aria-label="Ampliar fotografía: Niños sentados en el suelo durante una actividad">
+              <img src="img/escuela-11-mini.jpg" alt="Niños sentados en el suelo durante una actividad" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-12.jpg" data-galeria aria-label="Ampliar fotografía: Niñas junto a una mesa del salón de Escuela Dominical">
+              <img src="img/escuela-12-mini.jpg" alt="Niñas junto a una mesa del salón de Escuela Dominical" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-13.jpg" data-galeria aria-label="Ampliar fotografía: Niños de pie junto a una mesa del salón">
+              <img src="img/escuela-13-mini.jpg" alt="Niños de pie junto a una mesa del salón" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-16.jpg" data-galeria aria-label="Ampliar fotografía: Grupo de niños y adultos junto a las sillas del salón">
+              <img src="img/escuela-16-mini.jpg" alt="Grupo de niños y adultos junto a las sillas del salón" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-18.jpg" data-galeria aria-label="Ampliar fotografía: Participantes reunidos en el salón de Escuela Dominical">
+              <img src="img/escuela-18-mini.jpg" alt="Participantes reunidos en el salón de Escuela Dominical" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-19.jpg" data-galeria aria-label="Ampliar fotografía: Niñas compartiendo una actividad en el salón">
+              <img src="img/escuela-19-mini.jpg" alt="Niñas compartiendo una actividad en el salón" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+            <a class="foto" href="img/escuela-20.jpg" data-galeria aria-label="Ampliar fotografía: Niños sentados en el suelo del salón">
+              <img src="img/escuela-20-mini.jpg" alt="Niños sentados en el suelo del salón" loading="lazy" decoding="async" width="420" height="560">
+              <span>
+                Escuela Dominical
+              </span>
+            </a>
+          </div>
+          <div class="controles-galeria">
+            <p id="galeria-escuela-estado" class="estado-galeria" role="status" aria-live="polite">
+            </p>
+            <button type="button" class="boton boton-secundario" id="mostrar-galeria-escuela" aria-controls="galeria-escuela" hidden>
+              Mostrar más fotografías
+            </button>
+          </div>
+        </section>
+        
+          <section class="seccion nuestra-fe" id="nuestra-fe" aria-labelledby="titulo-nuestra-fe">
+            <div class="encabezado-seccion">
+              <p class="etiqueta-seccion">Iglesia Río de Dios</p>
+              <h2 id="titulo-nuestra-fe"><svg class="icono" aria-hidden="true"><use href="#icono-libro"></use></svg>Conoce nuestra fe</h2>
+              <p>Conoce estas enseñanzas a través de los carteles de nuestra iglesia. Puedes ampliar cada cartel o desplegar su texto para leerlo.</p>
+            </div>
+            <div class="galeria galeria-fe" id="galeria-fe" data-galeria-ampliable>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-1">La Biblia</h3>
+                <a class="foto cartel-fe" href="img/fe-01.png" data-galeria aria-label="Ampliar cartel: La Biblia">
+                  <img src="img/fe-01-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre La Biblia. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es la Inspiración viva de Dios, da esperanza y guía la humanidad.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-2">Dios Padre</h3>
+                <a class="foto cartel-fe" href="img/fe-02.png" data-galeria aria-label="Ampliar cartel: Dios Padre">
+                  <img src="img/fe-02-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Dios Padre. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es nuestro padre, que reina con poder, amor y autoridad por la eternidad.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-3">Dios Hijo</h3>
+                <a class="foto cartel-fe" href="img/fe-03.png" data-galeria aria-label="Ampliar cartel: Dios Hijo">
+                  <img src="img/fe-03-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Dios Hijo. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Jesús es el hijo de Dios, que murió por nosotros en la cruz para darnos vida eterna.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-4">Espíritu Santo</h3>
+                <a class="foto cartel-fe" href="img/fe-04.png" data-galeria aria-label="Ampliar cartel: Espíritu Santo">
+                  <img src="img/fe-04-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Espíritu Santo. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es nuestro consolador, vive en nosotros, nos guía y convence del pecado.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-5">Humanidad y pecado</h3>
+                <a class="foto cartel-fe" href="img/fe-05.png" data-galeria aria-label="Ampliar cartel: Humanidad y pecado">
+                  <img src="img/fe-05-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Humanidad y pecado. El texto está disponible debajo." loading="lazy" decoding="async" width="630" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Hombres y mujeres creados por “Dios” a su imagen. Separados por pecado, pero por fé en Jesucristo somos salvos.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-6">Salvación</h3>
+                <a class="foto cartel-fe" href="img/fe-06.png" data-galeria aria-label="Ampliar cartel: Salvación">
+                  <img src="img/fe-06-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Salvación. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es la gracia de Dios que nos libra del pecado al creer y confesar que Jesucristo es el Señor.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-7">¿Qué es un cristiano?</h3>
+                <a class="foto cartel-fe" href="img/fe-07.png" data-galeria aria-label="Ampliar cartel: ¿Qué es un cristiano?">
+                  <img src="img/fe-07-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre ¿Qué es un cristiano?. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Un cristiano por fé tiene vida eterna, por medio de la muerte y Resurrección de Jesus.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-8">La iglesia</h3>
+                <a class="foto cartel-fe" href="img/fe-08.png" data-galeria aria-label="Ampliar cartel: La iglesia">
+                  <img src="img/fe-08-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre La iglesia. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>La iglesia son Cristianos que comparten con amor y fe, las buenas nuevas y practican las enseñanzas de Jesucristo.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-9">Bautismo</h3>
+                <a class="foto cartel-fe" href="img/fe-09.png" data-galeria aria-label="Ampliar cartel: Bautismo">
+                  <img src="img/fe-09-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Bautismo. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es un acto público de obediencia, que nos une a la iglesia de Cristo dando inicio a una nueva vida.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-10">Cena del Señor</h3>
+                <a class="foto cartel-fe" href="img/fe-10.png" data-galeria aria-label="Ampliar cartel: Cena del Señor">
+                  <img src="img/fe-10-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Cena del Señor. El texto está disponible debajo." loading="lazy" decoding="async" width="630" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es participar en la celebración del sacrificio que Jesús hizo en la cruz, para que en nuestro caminar, reflexionemos y anunciemos su segunda venida.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-11">Ofrenda y diezmo</h3>
+                <a class="foto cartel-fe" href="img/fe-11.png" data-galeria aria-label="Ampliar cartel: Ofrenda y diezmo">
+                  <img src="img/fe-11-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Ofrenda y diezmo. El texto está disponible debajo." loading="lazy" decoding="async" width="630" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es un acto voluntario de adorar y agradecer a Dios por lo que Él nos da, para servir, según las Sagradas Escrituras guiadas por El Espíritu Santo.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-12">Líder</h3>
+                <a class="foto cartel-fe" href="img/fe-12.png" data-galeria aria-label="Ampliar cartel: Líder">
+                  <img src="img/fe-12-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Líder. El texto está disponible debajo." loading="lazy" decoding="async" width="560" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Es aquel que da buen ejemplo, ora con fe y tiene sabiduría, porque es guiado por el Espíritu Santo para traer unidad.</p>
+                </details>
+              </article>
+              <article class="tarjeta-fe">
+                <h3 id="tema-fe-13">Membresía</h3>
+                <a class="foto cartel-fe" href="img/fe-13.png" data-galeria aria-label="Ampliar cartel: Membresía">
+                  <img src="img/fe-13-mini.jpg" alt="Cartel de Iglesia Río de Dios sobre Membresía. El texto está disponible debajo." loading="lazy" decoding="async" width="630" height="840">
+                  <span>Ampliar cartel</span>
+                </a>
+                <details class="texto-cartel"><summary>Leer texto del cartel</summary>
+                  <p>Requisitos: 1. Confesar a Cristo como Salvador. 2. Ser bautizado. 3. Ser perseverante en la iglesia. 4. Ser obediente a la Palabra. 5. Tener voluntad de ser miembro.</p>
+                  <p>Beneficios: Ser guiados para crecer y poder servir a Dios y disfrutar de sus promesas.</p>
+                  <p>Privilegios: Es la oportunidad que Dios da para servirle a Él y a las personas.</p>
+                </details>
+              </article>
+            </div>
+            <div class="controles-galeria">
+              <p class="estado-galeria" id="galeria-fe-estado" aria-live="polite"></p>
+              <button class="boton boton-secundario" type="button" id="mostrar-galeria-fe" aria-controls="galeria-fe" hidden>Mostrar más temas</button>
+            </div>
+          </section>
+
+          <section class="seccion testimonio" id="testimonio" aria-labelledby="titulo-testimonio">
+          <div class="presentacion-testimonio">
+            <img class="retrato-diana" src="img/diana.jpg" alt="Diana, autora de este testimonio" loading="lazy" width="1100" height="825">
+            <div>
+              <p class="etiqueta-seccion">
+                Una historia de fe
+              </p>
+              <h2 id="titulo-testimonio">
+                El testimonio de Diana
+              </h2>
+              <blockquote>
+                <p>
+                  “Mi historia no es perfecta, todavía tengo mucho por aprender, pero hoy puedo decir que Jesús es parte de mi vida y que quiero seguir caminando con Él, confiando en sus planes y en todo lo que tiene preparado para mí”.
+                </p>
+                <cite>
+                  Diana
+                </cite>
+              </blockquote>
+            </div>
+          </div>
+          <details class="lectura-testimonio">
+            <summary>
+              Leer el testimonio completo de Diana
+            </summary>
+            <div class="testimonio-texto">
+              <p>
+                Bueno, quiero empezar contando un poquito de mi historia. Yo crecí en una familia católica y desde pequeña iba a la iglesia con mi mamá, pero, siendo sincera, nunca prestaba mucha atención a la misa. Muchas veces hasta me quedaba dormida. Crecí escuchando de Dios, sabía que existía y conocía algunas cosas de Él, pero nunca me había detenido a conocerlo de verdad ni a tener una relación personal con Él.
+              </p>
+              <p>
+                Cuando mi mamá falleció, yo tenía 13 años y fue una etapa muy difícil para mí. En 2023, cuando tenía esa misma edad, la Miss Kylie me invitó a asistir a la Iglesia Río de Dios, específicamente al grupo de jóvenes, Youth Group. Yo decidí acompañarla y fue así como empecé a asistir. Poco a poco fui escuchando más acerca de Dios, aprendiendo y conociendo un poquito más de Él, pero todavía no estaba cerca de Jesús. Sabía quién era, pero no lo conocía realmente.
+              </p>
+              <p>
+                Pasó el tiempo y llegó el año 2025. Durante ese año tuve la oportunidad de traducir y fue ahí donde pasó algo que cambió muchas cosas en mi vida. Recuerdo que estábamos en la radio y varias personas estaban compartiendo sus testimonios. En ese momento, la Miss Kylie se acercó a mí y me preguntó: «Diana, ¿vos conocés a Jesús?». Yo le respondí que sí, pero después me preguntó: «Está bien, pero ¿sabés quién es Él?». Y nuevamente le dije que sí, cuando en realidad no estaba segura de conocerlo.
+              </p>
+              <p>
+                Después, Herman, que era uno de los que estaba traduciendo con nosotros, comenzó a contar su testimonio. Él hablaba de cómo pensaba que conocía a Cristo, pero que realmente no lo hacía. Esa noche me fui a mi casa pensando en las preguntas que me había hecho la Miss Kylie. Llegué y me pregunté: ¿De verdad conozco a Jesús? ¿De verdad sé quién es Él? ¿O simplemente digo que lo conozco porque crecí escuchando de Él?
+              </p>
+              <p>
+                Cuando llegué a mi casa empecé a llorar muchísimo porque extrañaba a mi mamá. Tenía tantas cosas guardadas que terminé reclamándole a Dios. Estaba enojada con Él, incluso llegué a decirle que lo odiaba. Le preguntaba por qué, si Él era el Señor, se había llevado a mi mamá y me había dejado con tanto dolor.
+              </p>
+              <p>
+                Pero hay algo muy especial que quiero contar. Desde cuarto grado siempre he tenido un versículo que me ha acompañado: Jeremías 29:11. Recuerdo que un maestro lo puso en la decoración del salón y desde ese momento me lo aprendí. Siempre ha sido uno de mis versículos favoritos.
+              </p>
+              <p>
+                Esa misma noche, mientras estaba llorando y reclamándole a Dios, recibí una notificación de mi aplicación de la Biblia. Era el versículo del día. Lo curioso es que nunca me llegaban esas notificaciones de noche, pero justamente esa noche llegó. ¿Y saben qué versículo era? Jeremías 29:11. Cuando lo vi, lo primero que pensé fue: Dios me está hablando.
+              </p>
+              <p>
+                Comencé a llorar nuevamente, pero esta vez empecé a pedirle perdón. Le pedí que me diera paz y que me ayudara con todo lo que estaba sintiendo. Esa noche hice una oración y decidí entregarle mi vida a Jesús. Le pedí perdón por las cosas que había hecho, perdoné a las personas que me habían lastimado y también pedí perdón a las personas que yo había lastimado. Puedo decir que sentí una paz que nunca había sentido antes. No significa que de repente dejé de extrañar a mi mamá o que todos mis problemas desaparecieron, pero sentí que ya no tenía que seguir cargando con tantas cosas.
+              </p>
+              <p>
+                Los primeros días fueron muy bonitos. Me sentía diferente, estaba feliz y tenía una paz que no puedo explicar. Pero después de un tiempo me fui alejando. Volví a hacer muchas de las cosas que hacía antes y poco a poco me perdí nuevamente.
+              </p>
+              <p>
+                Hasta que llegó un momento en el que me di cuenta de que no estaba haciendo las cosas bien. Me pregunté qué estaba haciendo con mi relación con Dios y recuerdo pensar: «Yo quiero volver a Ti, Señor. No quiero seguir así». Y regresé. Esta vez quería hacerlo de verdad, quería conocerlo más y tener una relación con Él.
+              </p>
+              <p>
+                En 2026 también tomé la decisión de bautizarme en la Iglesia Río de Dios. Aunque ya había sido bautizada en la iglesia católica, decidí hacerlo nuevamente porque quería declarar públicamente mi fe en Jesús y mi decisión de seguirlo.
+              </p>
+              <p>
+                Hoy puedo decir que me he convertido en una nueva criatura en Cristo. Todavía tengo muchas cosas que aprender, todavía hay días difíciles y sigo extrañando a mi mamá, pero algo que tengo muy claro es que Dios tiene planes para mí. Sé que Dios nos da la fuerza para enfrentar las cosas que vivimos y que, aunque muchas veces no entendamos por qué suceden ciertas situaciones, Él tiene un propósito. Yo sé que sus planes para mi vida son de bien, que me van a prosperar y que tiene preparado un futuro y una esperanza para mí.
+              </p>
+              <p>
+                Tal vez ahora no entienda muchas cosas, pero confío en que algún día podré ver cómo todo ha sido parte de su propósito. Jeremías 29:11 siempre ha sido un versículo muy especial para mí, pero ahora tiene un significado todavía más grande.
+              </p>
+              <p>
+                Y como una última cosa que quisiera dejarles a ustedes es que busquen a Jesús, pero que de verdad lo busquen. No se queden solamente con saber quién es o con haber escuchado hablar de Él. Dense la oportunidad de conocerlo personalmente. Mi historia no es perfecta, todavía tengo mucho por aprender, pero hoy puedo decir que Jesús es parte de mi vida y que quiero seguir caminando con Él, confiando en sus planes y en todo lo que tiene preparado para mí.
+              </p>
+            </div>
+          </details>
+        </section>
+        <!-- Lector de consulta: solicita únicamente el libro y capítulo elegidos. -->
+        <section class="seccion biblia" id="biblia" aria-labelledby="titulo-biblia">
+          <div class="encabezado-biblia">
+            <p class="etiqueta-seccion">
+              Un momento en la Palabra
+            </p>
+            <h2 id="titulo-biblia">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-libro">
+                </use>
+              </svg>
+              Consultar la Biblia
+            </h2>
+            <p>
+              Elige una versión, un libro y un capítulo para leer. También puedes comparar el pasaje en español e inglés.
+            </p>
+          </div>
+          <div id="panel-biblia" aria-busy="false">
+            <form id="formulario-biblia">
+              <div class="campos-biblia">
+                <div>
+                  <label for="idioma-biblia">
+                    Idioma de lectura
+                  </label>
+                  <select id="idioma-biblia">
+                    <option value="es">
+                      Español
+                    </option>
+                    <option value="en">
+                      English
+                    </option>
+                  </select>
+                </div>
+                <div>
+                  <label for="version-biblia">
+                    Versión bíblica
+                  </label>
+                  <select id="version-biblia">
+                    <option value="RV1960">
+                      Reina-Valera 1960
+                    </option>
+                    <option value="NTV">
+                      Nueva Traducción Viviente
+                    </option>
+                    <option value="LBLA">
+                      La Biblia de las Américas
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <button class="boton boton-secundario" type="button" id="cargar-libros-biblia" disabled>
+                Cargar libros
+              </button>
+              <div class="campos-biblia seleccion-pasaje">
+                <div>
+                  <label for="libro-biblia">
+                    Libro
+                  </label>
+                  <select id="libro-biblia" disabled>
+                    <option value="">
+                      Primero carga los libros
+                    </option>
+                  </select>
+                </div>
+                <div>
+                  <label for="capitulo-biblia">
+                    Capítulo
+                  </label>
+                  <select id="capitulo-biblia" disabled>
+                    <option value="">
+                      Selecciona un libro
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <label class="opcion-comparar" for="comparar-biblia">
+                <input type="checkbox" id="comparar-biblia" aria-controls="opciones-comparacion">
+                <span id="etiqueta-comparar">
+                  Comparar también en inglés
+                </span>
+              </label>
+              <div id="opciones-comparacion" hidden>
+                <label for="version-comparacion">
+                  Versión para comparar
+                </label>
+                <select id="version-comparacion" disabled>
+                  <option value="WEB">
+                    World English Bible
+                  </option>
+                  <option value="KJV">
+                    King James Version
+                  </option>
+                  <option value="NLT">
+                    New Living Translation
+                  </option>
+                </select>
+              </div>
+              <button class="boton consultar-biblia" type="submit" id="consultar-biblia" disabled>
+                Consultar capítulo
+              </button>
+            </form>
+            <p class="estado-biblia" id="estado-biblia" role="status" aria-live="polite">
+              Elige un idioma y una versión. Pulsa «Cargar libros» para comenzar.
+            </p>
+            <div id="lectura-biblia" class="lectura-biblia" hidden>
+              <article class="columna-biblia" id="lectura-principal" lang="es">
+                <header>
+                  <h3 id="referencia-biblia" tabindex="-1">
+                  </h3>
+                  <p id="nombre-version-biblia">
+                  </p>
+                </header>
+                <div class="versiculos-biblia" id="versiculos-biblia">
+                </div>
+              </article>
+              <article class="columna-biblia" id="lectura-comparacion" lang="en" hidden>
+                <header>
+                  <h3 id="referencia-comparacion">
+                  </h3>
+                  <p id="nombre-version-comparacion">
+                  </p>
+                </header>
+                <p id="error-comparacion" class="error-comparacion" role="status">
+                </p>
+                <div class="versiculos-biblia" id="versiculos-comparacion">
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="fuente-biblia">
+            Textos consultados en
+            <a href="https://bolls.life/" target="_blank" rel="noopener noreferrer">
+              Bolls Bible
+              <span class="solo-lector">
+                (abre otra pestaña)
+              </span>
+            </a>
+            . La versión utilizada se indica junto a cada pasaje. Requiere conexión a internet.
+          </p>
+          <noscript>
+            <p>
+              Activa JavaScript para consultar la Biblia aquí o
+              <a href="https://bolls.life/" target="_blank" rel="noopener noreferrer">
+                léela en Bolls Bible
+              </a>
+              .
+            </p>
+          </noscript>
+        </section>
+        <div class="fila-contacto">
+          <section class="oracion" id="oracion" aria-labelledby="titulo-oracion">
+            <h2 id="titulo-oracion">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-mensaje">
+                </use>
+              </svg>
+              ¿Podemos orar por ti?
+            </h2>
+            <p>
+              Comparte tu petición de oración con nosotros. Queremos acompañarte en oración.
+            </p>
+            <form id="formulario-oracion">
+              <label for="nombre">
+                Tu nombre
+                <span>
+                  (opcional)
+                </span>
+              </label>
+              <input type="text" id="nombre" name="nombre" maxlength="80" autocomplete="given-name" placeholder="Tu nombre" aria-describedby="error-nombre">
+              <p id="error-nombre" class="error" aria-live="polite">
+              </p>
+              <label for="peticion">
+                Petición de oración
+                <span>
+                  (obligatoria)
+                </span>
+              </label>
+              <textarea id="peticion" name="peticion" rows="3" minlength="10" maxlength="1500" required placeholder="Escribe tu petición de oración…" aria-describedby="ayuda-peticion error-peticion"></textarea>
+              <p class="ayuda" id="ayuda-peticion">
+                Entre 10 y 1500 caracteres. Comparte solo los detalles que desees comunicar.
+              </p>
+              <p id="error-peticion" class="error" aria-live="polite">
+              </p>
+              <button class="boton boton-formulario" type="submit" id="preparar" disabled>
+                Preparar petición
+              </button>
+              <p class="privacidad">
+                El sitio no envía ni guarda tu petición. Tú decides si continúas a WhatsApp para enviarla.
+              </p>
+              <div class="resultado" id="resultado" hidden>
+                <h3>
+                  Tu mensaje está preparado
+                </h3>
+                <p class="vista-mensaje" id="vista-mensaje">
+                </p>
+                <p>
+                  Aún no se ha enviado. Puedes revisarlo en WhatsApp y pulsar Enviar cuando lo decidas.
+                </p>
+                <a class="boton" id="continuar-whatsapp" target="_blank" rel="noopener noreferrer">
+                  Continuar a WhatsApp
+                  <span class="solo-lector">
+                    (abre otra pestaña)
+                  </span>
+                </a>
+              </div>
+            </form>
+            <noscript>
+              <p>
+                Activa JavaScript para preparar tu petición o
+                <a href="https://wa.me/50499360390">
+                  abre WhatsApp directamente
+                </a>
+                .
+              </p>
+            </noscript>
+          </section>
+          <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
+            <h2 id="titulo-contacto">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-telefono">
+                </use>
+              </svg>
+              Contáctanos
+            </h2>
+            <div class="contacto-interior">
+              <div>
+                <address>
+                  <p>
+                    <svg class="icono" aria-hidden="true">
+                      <use href="#icono-telefono">
+                      </use>
+                    </svg>
+                    <a href="tel:+50499360390">
+                      +504 9936-0390
+                    </a>
+                  </p>
+                  <p>
+                    <svg class="icono" aria-hidden="true">
+                      <use href="#icono-ubicacion">
+                      </use>
+                    </svg>
+                    <span>
+                      Gracias, Lempira,
+                      <br>
+                      Honduras
+                    </span>
+                  </p>
+                </address>
+                <div class="redes">
+                  <a href="https://www.instagram.com/youthriodedios?fqnt=MXYxeTBkNmM0MG4zZg==" target="_blank" rel="noopener noreferrer">
+                    Instagram · @youthriodedios
+                    <span class="solo-lector">
+                      (abre otra pestaña)
+                    </span>
+                  </a>
+                  <a href="https://www.facebook.com/share/1554iGxPUfW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+                    Facebook · Río de Dios
+                    <span class="solo-lector">
+                      (abre otra pestaña)
+                    </span>
+                  </a>
+                </div>
+                <div class="acciones-contacto">
+                  <a class="boton" href="https://wa.me/50499360390" target="_blank" rel="noopener noreferrer">
+                    WhatsApp
+                    <span class="solo-lector">
+                      (abre otra pestaña)
+                    </span>
+                  </a>
+                  <a class="boton boton-secundario" href="tel:+50499360390">
+                    Llamar
+                  </a>
+                </div>
+              </div>
+              <div class="ubicacion">
+                <svg class="icono" aria-hidden="true">
+                  <use href="#icono-ubicacion">
+                  </use>
+                </svg>
+                <h3>
+                  Visítanos
+                </h3>
+                <p>
+                  Iglesia Río de Dios
+                  <br>
+                  Gracias, Lempira
+                </p>
+                <a href="https://maps.app.goo.gl/cG5mB2Zx8ZjHLzm77?g_st=iw" target="_blank" rel="noopener noreferrer">
+                  Abrir ubicación en Google Maps
+                  <span class="solo-lector">
+                    (abre otra pestaña)
+                  </span>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="pie">
+      <div class="contenedor pie-interior">
+        <a class="marca-pie" href="#inicio">
+          <img src="img/logo.png" alt="Logotipo digitalizado de Iglesia Río de Dios" loading="lazy" width="1367" height="1151">
+        </a>
+        <div>
+          <nav aria-label="Enlaces del pie de página">
+            <a href="#inicio">
+              Inicio
+            </a>
+            <a href="#nosotros">
+              Nosotros
+            </a>
+            <a href="#pastores">
+              Pastores
+            </a>
+            <a href="#horarios">
+              Horarios
+            </a>
+            <a href="#ministerios">
+              Ministerios
+            </a>
+            <a href="#galeria">
+              Galería
+            </a>
+            <a href="#escuela-dominical">
+              Escuela Dominical
+            </a>
+            <a href="#nuestra-fe">Conoce nuestra fe</a>
+          <a href="#testimonio">
+              Testimonio
+            </a>
+            <a href="#biblia">
+              <svg class="icono" aria-hidden="true">
+                <use href="#icono-libro">
+                </use>
+              </svg>
+              Biblia
+            </a>
+            <a href="#oracion">
+              Oración
+            </a>
+            <a href="#contacto">
+              Contacto
+            </a>
+          </nav>
+          <div class="redes-pie">
+            <a href="https://www.instagram.com/youthriodedios?fqnt=MXYxeTBkNmM0MG4zZg==" target="_blank" rel="noopener noreferrer">
+              Instagram
+              <span class="solo-lector">
+                (abre otra pestaña)
+              </span>
+            </a>
+            <a href="https://www.facebook.com/share/1554iGxPUfW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+              Facebook
+              <span class="solo-lector">
+                (abre otra pestaña)
+              </span>
+            </a>
+          </div>
+          <p>
+            © 2026 Iglesia Río de Dios. Todos los derechos reservados.
+          </p>
+        </div>
+        <a class="volver-inicio" href="#inicio">
+          Volver al inicio
+        </a>
+      </div>
+    </footer>
+    <!-- El diálogo mantiene el foco dentro de la fotografía y admite Escape. -->
+    <dialog id="modal-galeria" aria-labelledby="descripcion-foto">
+      <button class="cerrar-modal" type="button" aria-label="Cerrar fotografía">
+        Cerrar ×
+      </button>
+      <figure>
+        <img id="foto-ampliada" alt="">
+        <figcaption id="descripcion-foto">
+        </figcaption>
+      </figure>
+    </dialog>
+  </body>
+</html>
